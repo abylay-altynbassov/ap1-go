@@ -1,7 +1,10 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
-	fmt.Println("Hello, Go!")
+	fmt.Println(Discount(-12))
+	fmt.Println(ValidateRating(5.1))
 }
