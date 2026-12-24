@@ -64,4 +64,5 @@ func main() {
 	fmt.Println(errors.Is(err, catalog.ErrNotFound))
 
 	show(fakeFinder{}, 7)
+
 }
